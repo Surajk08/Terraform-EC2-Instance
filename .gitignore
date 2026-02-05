@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# SSH keys
+*.pem
+terra-key-ec2
+terra-key-ec2.pub
+
+# OS files
+.DS_Store
+Thumbs.db
