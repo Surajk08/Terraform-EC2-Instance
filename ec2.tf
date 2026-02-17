@@ -67,6 +67,7 @@ resource "aws_instance" "my_instance" {
     security_groups = [aws_security_group.my_security_group.name]
     instance_type = var.ec2_instance_type # using variable for instance type
     ami = var.ec2_ami_id  # Ubuntu Server 22.04 LTS (HVM), SSD Volume Type in us-east-1
+    user_data = filebase64("install_nginx.sh")
     
     root_block_device {
         volume_size = var.ec2_root_stroage_size
